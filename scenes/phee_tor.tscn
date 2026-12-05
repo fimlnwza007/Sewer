@@ -2613,3 +2613,6 @@ libraries/ = SubResource("AnimationLibrary_eick6")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1469229442]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8388672, -0.21657169)
 shape = SubResource("CapsuleShape3D_3gaps")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=374624746]
+light_color = Color(0.7037129, 0, 0.09013919, 1)
