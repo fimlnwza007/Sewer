@@ -14,6 +14,7 @@ config/name="mobile horror"
 run/main_scene="uid://dodoq13q33uxf"
 config/features=PackedStringArray("4.6", "Mobile")
 boot_splash/show_image=false
+boot_splash/stretch_mode=0
 config/icon="res://icon.svg"
 
 [autoload]
